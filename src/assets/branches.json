@@ -1,0 +1,185 @@
+{
+ 
+  "branches": [
+    {
+      "id": "1",
+      "code": "CSE",
+      "name": "Computer Science and Engineering",
+      "key_subjects": [
+        "Programming",
+        "Data Structures",
+        "Algorithms",
+        "Operating Systems",
+        "Databases",
+        "Computer Networks"
+      ],
+      "skills_gained": [
+        "Problem solving",
+        "Software development",
+        "Logical thinking",
+        "System design"
+      ],
+      "career_options": [
+        "Software Engineer",
+        "Web Developer",
+        "Data Analyst",
+        "System Engineer"
+      ],
+      "higher_studies": [
+        "M.Tech",
+        "MS",
+        "MBA",
+        "Research (PhD)"
+      ],
+      "description": "Focuses on computing, software systems, and modern digital technologies used in IT and software industries.",
+      "img":"/images/cse.jpeg"
+
+    },
+    {
+      "id": "2",
+      "code": "ME",
+      "name": "Mechanical Engineering",
+      "key_subjects": [
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Machine Design",
+        "Manufacturing Processes"
+      ],
+      "skills_gained": [
+        "Design analysis",
+        "Manufacturing knowledge",
+        "Mechanical problem solving"
+      ],
+      "career_options": [
+        "Design Engineer",
+        "Production Engineer",
+        "Maintenance Engineer"
+      ],
+      "higher_studies": [
+        "M.Tech",
+        "MBA",
+        "Public Sector Exams"
+      ],
+      
+             "img":"/images/mech.jpeg",
+
+      "description": "Deals with mechanical systems, machines, manufacturing, and industrial engineering applications."
+    },
+    {
+      "id": "3",
+      "code": "ECE",
+      "name": "Electronics and Communication Engineering",
+      "key_subjects": [
+        "Electronic Circuits",
+        "Signals and Systems",
+        "Communication Systems",
+        "Embedded Systems"
+      ],
+      "skills_gained": [
+        "Circuit analysis",
+        "Embedded programming",
+        "Signal processing"
+      ],
+      "career_options": [
+        "Electronics Engineer",
+        "Embedded Engineer",
+        "Network Engineer"
+      ],
+      "higher_studies": [
+        "M.Tech",
+        "MS",
+        "Research"
+      ],
+         
+       "img":"/images/ece.jpeg",
+      "description": "Covers electronics, communication systems, and modern embedded technologies."
+    },
+    {
+      "id": "4",
+      "code": "EEE",
+      "name": "Electrical and Electronics Engineering",
+      "key_subjects": [
+        "Electrical Machines",
+        "Power Systems",
+        "Control Systems",
+        "Power Electronics"
+      ],
+      "skills_gained": [
+        "Power system analysis",
+        "Electrical design",
+        "Control systems"
+      ],
+      "career_options": [
+        "Electrical Engineer",
+        "Power Engineer",
+        "Control Engineer"
+      ],
+      "higher_studies": [
+        "M.Tech",
+        "PSU Exams",
+        "Research"
+      ],
+             "img":"/images/ee.jpeg",
+
+      "description": "Focuses on electrical power, machines, control systems, and industrial electrical applications."
+    },
+    {
+      "id": "5",
+      "code": "CE",
+      "name": "Civil Engineering",
+      "key_subjects": [
+        "Structural Engineering",
+        "Geotechnical Engineering",
+        "Transportation Engineering",
+        "Environmental Engineering"
+      ],
+      "skills_gained": [
+        "Structural design",
+        "Construction planning",
+        "Site management"
+      ],
+      "career_options": [
+        "Civil Engineer",
+        "Site Engineer",
+        "Structural Engineer"
+      ],
+      "higher_studies": [
+        "M.Tech",
+        "UPSC / PSC",
+        "Research"
+      ],
+             "img":"/images/civil.jpeg",
+
+      "description": "Involves design, construction, and maintenance of infrastructure projects."
+    },{
+    "id": "6",
+    "code": "CHE",
+    "name": "Chemical Engineering",
+    "key_subjects": [
+      "Process Engineering",
+      "Thermodynamics",
+      "Reaction Engineering",
+      "Material Science"
+    ],
+    "skills_gained": [
+      "Process design",
+      "Chemical analysis",
+      "Problem solving in chemical processes"
+    ],
+    "career_options": [
+      "Process Engineer",
+      "Chemical Analyst",
+      "Plant Engineer"
+    ],
+    "higher_studies": [
+      "M.Tech",
+      "MBA",
+      "Research"
+    ],
+           "img":"/images/chem.jpeg",
+
+    "description": "Deals with chemical processes, production, and transformation of raw materials into valuable products."
+  }
+  
+  ]
+}

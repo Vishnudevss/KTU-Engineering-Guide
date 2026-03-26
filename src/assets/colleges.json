@@ -1,0 +1,100 @@
+{
+  "colleges": [
+    {
+      "id": "1",
+      "name": "College of Engineering Trivandrum",
+      "district": "Thiruvananthapuram",
+      "type": "Government",
+      "img": "images/cet.jpg",
+      "description": "The oldest engineering college in Kerala, known for academic excellence and strong placements."
+    },
+    {
+      "id": "2",
+      "name": "Government Engineering College Thrissur",
+      "district": "Thrissur",
+      "type": "Government",
+      "img": "images/tsr.jpeg",
+      "description": "A prestigious government college with strong alumni network and research culture."
+    },
+    {
+      "id": "3",
+      "name": "Government Engineering College Barton Hill",
+      "district": "Thiruvananthapuram",
+      "type": "Government",
+      "img": "images/bartan.jpeg",
+      "description": "Well-known for computer science and electronics programs."
+    },
+    {
+      "id": "4",
+      "name": "Model Engineering College",
+      "district": "Ernakulam",
+      "type": "Government Aided",
+      "img": "images/model.jpeg",
+      "description": "Famous for coding culture, startups, and top placements."
+    },
+    {
+      "id": "5",
+      "name": "TKM College of Engineering",
+      "district": "Kollam",
+      "type": "Government Aided",
+      "img": "images/demo.jpeg",
+      "description": "One of Kerala’s oldest aided engineering colleges."
+    },
+    {
+      "id": "6",
+      "name": "Government Engineering College Kozhikode",
+      "district": "Kozhikode",
+      "type": "Government",
+      "img": "images/demo.jpeg",
+      "description": "A reputed college serving North Kerala."
+    },
+    {
+      "id": "7",
+      "name": "Rajagiri School of Engineering and Technology",
+      "district": "Ernakulam",
+      "type": "Private",
+      "img": "images/demo.jpeg",
+      "description": "Top private college with excellent placement support."
+    },
+    {
+      "id": "8",
+      "name": "Federal Institute of Science and Technology",
+      "district": "Ernakulam",
+      "type": "Private",
+      "img": "images/demo.jpeg",
+      "description": "Industry-focused engineering education."
+    },
+    {
+      "id": "9",
+      "name": "Mar Baselios College of Engineering and Technology",
+      "district": "Thiruvananthapuram",
+      "type": "Private",
+      "img": "images/demo.jpeg",
+      "description": "Known for disciplined academics and consistent results."
+    },
+    {
+      "id": "10",
+      "name": "Saintgits College of Engineering",
+      "district": "Kottayam",
+      "type": "Private",
+      "img": "images/demo.jpeg",
+      "description": "Focuses on quality education and skill development."
+    },
+    {
+      "id": "11",
+      "name": "LBS Institute of Technology for Women",
+      "district": "Thiruvananthapuram",
+      "type": "Government Aided",
+      "img": "images/demo.jpeg",
+      "description": "A leading engineering college exclusively for women."
+    },
+    {
+      "id": "12",
+      "name": "Muthoot Institute of Technology and Science",
+      "district": "Ernakulam",
+      "type": "Private",
+      "img": "images/demo.jpeg",
+      "description": "Modern campus with emphasis on innovation and research."
+    }
+  ]
+}
